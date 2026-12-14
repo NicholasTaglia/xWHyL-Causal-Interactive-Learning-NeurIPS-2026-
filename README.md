@@ -80,14 +80,14 @@ The CIL report (`combined_report_per_round.csv`) groups metrics by configuration
 ## Citation
 
 ```bibtex
-@inproceedings{tagliapietra2026xwhyl,
-  title     = {{xWhyL}: Causal Interactive Learning},
-  author    = {Tagliapietra, Nicholas and Busch, Florian Peter and Willig, Moritz and
-               Ze{\v{c}}evi{\'c}, Matej and Halilaj, Lavdim and Luettin, Juergen and
-               Kersting, Kristian},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=nl4FBxtsew}
+@misc{tagliapietra2026xwhylcausalinteractivelearning,
+      title={xWhyL: Causal Interactive Learning}, 
+      author={Nicholas Tagliapietra and Florian Peter Busch and Moritz Willig and Matej Zečević and Lavdim Halilaj and Juergen Luettin and Kristian Kersting},
+      year={2026},
+      eprint={2609.26037},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2609.26037}, 
 }
 ```
 
