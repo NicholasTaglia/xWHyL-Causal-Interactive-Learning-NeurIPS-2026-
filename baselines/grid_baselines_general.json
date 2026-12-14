@@ -1,0 +1,31 @@
+{
+  "batch_dir": "batch_results_baselines",
+
+  "bsub": {
+    "queue": "batch_cpu",
+    "cores": 2,
+    "memory": 40000,
+    "time": "12:00",
+    "preamble": "source ~/miniconda3/etc/profile.d/conda.sh && conda activate cel"
+  },
+
+  "configs_per_job": 5,
+
+  "common": {
+    "num_samples": 1000,
+    "standardize": true,
+    "standardize_mode": "standardize",
+    "seeds": [4, 6, 66, 42, 90, 1, 12, 123, 1234, 12345]
+  },
+
+  "grid": {
+    "baseline": ["pc", "lges", "notears", "dagma"],
+    "dataset": ["ER1_mlp_10", "ER2_mlp_10", "ER3_mlp_10",
+  "ER1_mlp_25", "ER2_mlp_25", "ER3_mlp_25",
+  "ER1_mlp_50", "ER2_mlp_50", "ER3_mlp_50",
+  "ER1_mlp_100", "ER2_mlp_100", "ER3_mlp_100",
+  "ER1_mlp_200", "ER2_mlp_200", "ER3_mlp_200"],
+    "n_prior_edges": [25],
+    "oracle_error_rate": [0]
+  }
+}
